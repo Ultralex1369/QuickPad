@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuickPad</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+```
+<div id="loginScreen">
+    <h1>QuickPad</h1>
+    <p>Enter your 4-digit code</p>
+
+    <input
+        id="codeInput"
+        type="text"
+        inputmode="numeric"
+        maxlength="4"
+        placeholder="0000"
+    >
+
+    <button id="enterBtn">Enter</button>
+    <p id="loginStatus"></p>
+</div>
+
+<div id="padScreen" style="display: none;">
+    <div class="topbar">
+        <h1>QuickPad</h1>
+        <span id="saveStatus">Saved</span>
+    </div>
+
+    <textarea
+        id="textBox"
+        placeholder="Type or paste anything here..."
+    ></textarea>
+
+    <div class="buttons">
+        <button id="copyBtn">Copy All</button>
+        <button id="clearBtn">Clear</button>
+    </div>
+</div>
+
+<script type="module" src="app.js"></script>
+```
+
+</body>
+</html>
